@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+*.db
+*.db-wal
+*.db-shm
+Data/
+__pycache__/
+logs/
+installer/stage/
+installer/output/
+installer/tools/
+# the admin-mode journal holds names and contact details
+backend/data/admin-journal.jsonl

@@ -1,0 +1,27 @@
+ALUMNI - PLEASE READ BEFORE INSTALLING
+
+This program contains personal information about students and alumni:
+names, phone numbers, email addresses, dates of birth and academic results.
+
+  * Install it only if you are authorised to see this information.
+  * Do not pass the installer on to anyone else.
+  * Anyone who can use this Windows account can open the program:
+    there is no separate password.
+
+How it works
+
+  * Everything runs on this computer. Nothing is sent over the internet,
+    including the "Chat with AI" feature, which uses a model stored on
+    this computer.
+  * No administrator rights are needed. It installs for your account only.
+  * To start it, open "Alumni" from the Start menu. A small window opens
+    and the page appears in your browser. Keep that window open while you
+    work, and close it to stop the program.
+  * To remove it, close the Alumni window, then use "Add or remove
+    programs" in Windows settings.
+
+Included software
+
+  * Node.js (MIT licence), Ollama (MIT licence)
+  * Chat model: see the "licenses" folder in the install location for the
+    model's licence, which limits commercial use by large organisations.
